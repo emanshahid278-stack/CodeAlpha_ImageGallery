@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery | CodeAlpha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Image Gallery</h1>
+    <p class="subtitle">Photography Showcase</p>
+</header>
+
+<!-- Category Filter Buttons -->
+<div class="filter-buttons">
+    <button class="active" onclick="filterGallery('all', this)">All</button>
+    <button onclick="filterGallery('nature', this)">Nature</button>
+    <button onclick="filterGallery('building', this)">Buildings</button>
+</div>
+
+<section class="gallery">
+    <div class="item" data-category="building">
+        <img src="images/img1.JPG" onclick="openLightbox(0)">
+        <div class="overlay">Old Building</div>
+    </div>
+
+    <div class="item" data-category="building">
+        <img src="images/img2.JPG" onclick="openLightbox(1)">
+        <div class="overlay">University Capture</div>
+    </div>
+
+    <div class="item" data-category="nature">
+        <img src="images/img3.JPG" onclick="openLightbox(2)">
+        <div class="overlay">Autumn</div>
+    </div>
+
+    <div class="item" data-category="nature">
+        <img src="images/img4.JPG" onclick="openLightbox(3)">
+        <div class="overlay">Falling Leaves</div>
+    </div>
+
+    <div class="item" data-category="nature">
+        <img src="images/img5.JPG" onclick="openLightbox(4)">
+        <div class="overlay">Memories Fading</div>
+    </div>
+
+    <div class="item" data-category="building">
+        <img src="images/img6.JPG" onclick="openLightbox(5)">
+        <div class="overlay">Window</div>
+    </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="outsideClick(event)">
+    <span class="close" onclick="closeLightbox()">×</span>
+    <img id="lightbox-img">
+    <p id="lightbox-caption"></p>
+    <button class="nav prev" onclick="prevImage()">❮</button>
+    <button class="nav next" onclick="nextImage()">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
